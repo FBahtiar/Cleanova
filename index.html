@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cleanova - Dasbor Interaktif</title>
+    
+    <!-- Link ke CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <h1>🌿 EcoZone</h1>
+                <p>Dasbor Interaktif: Teknologi Daur Ulang Limbah Cair Cerdas</p>
+            </div>
+            <div class="connection-status">
+                <div class="status-dot" id="status-dot"></div>
+                <span id="connection-text">Offline</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav>
+        <div class="nav-container">
+            <a href="#proses">Proses</a>
+            <a href="#komponen">Komponen</a>
+            <a href="#dasbor">Dasbor IoT</a>
+            <a href="#ai">Simulasi AI</a>
+        </div>
+    </nav>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <div class="container">
+
+        <!-- HERO SECTION -->
+        <div class="hero">
+            <h2>Pengolahan Air Limbah Cair IPHP</h2>
+            <p>Sistem daur ulang limbah cair industri pertanian berbasis Ozonisasi-Elektrokoagulasi yang terintegrasi dengan IoT dan Kecerdasan Buatan.</p>
+        </div>
+
+        <!-- ========== PROSES SECTION ========== -->
+        <section id="proses">
+            <h2 class="section-title">Alur Proses Pengolahan</h2>
+            <p class="section-desc">Sistem ini mengubah limbah cair IPHP menjadi air untuk pengolahan industri melalui empat tahap. Klik setiap tahap untuk memahami cara kerjanya secara mendetail dan mengapa setiap langkah sangat penting untuk keberhasilan proses secara keseluruhan.</p>
+            
+            <div class="process-flow">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h4>Filtrasi</h4>
+                    <p>Penyaringan partikel padat besar dari limbah cair</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h4>Elektrokoagulasi</h4>
+                    <p>Penggumpalan partikel halus menggunakan arus listrik</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h4>Ozonisasi</h4>
+                    <p>Oksidasi kontaminan organik dengan gas ozon</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h4>Sterilisasi UV-C</h4>
+                    <p>Pembunuhan mikroorganisme dengan sinar ultraviolet</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== KOMPONEN SECTION ========== -->
+        <section id="komponen">
+            <h2 class="section-title">Anatomi Prototipe</h2>
+            <p class="section-desc">Setiap bagian dari prototipe ini dipilih secara teliti untuk menjalankan fungsi spesifik. Jelajahi berbagai kategori komponen untuk melihat daftar material, spesifikasi, dan peranannya dalam membangun sistem pengolahan yang canggih ini.</p>
+            
+            <div class="component-filters">
+                <button class="filter-btn active" onclick="filterComponents('all')">Semua</button>
+                <button class="filter-btn" onclick="filterComponents('struktural')">Struktural</button>
+                <button class="filter-btn" onclick="filterComponents('pengolahan')">Pengolahan</button>
+                <button class="filter-btn" onclick="filterComponents('elektronik')">Elektronik</button>
+            </div>
+
+            <div class="components-grid">
+                <div class="component-card" data-category="pengolahan">
+                    <h4>🧪 Tabung Reaktor</h4>
+                    <span class="category">Pengolahan</span>
+                    <ul>
+                        <li>Material: Stainless Steel 316</li>
+                        <li>Kapasitas: 10 Liter</li>
+                        <li>Fungsi: Wadah proses elektrokoagulasi</li>
+                    </ul>
+                </div>
+                <div class="component-card" data-category="pengolahan">
+                    <h4>⚡ Elektroda Plate</h4>
+                    <span class="category">Pengolahan</span>
+                    <ul>
+                        <li>Material: Aluminium & Iron</li>
+                        <li>Jumlah: 6 Plate</li>
+                        <li>Fungsi: Sumber ion untuk koagulasi</li>
+                    </ul>
+                </div>
+                <div class="component-card" data-category="pengolahan">
+                    <h4>🌊 Generator Ozon</h4>
+                    <span class="category">Pengolahan</span>
+                    <ul>
+                        <li>Kapasitas: 500mg/h</li>
+                        <li>Power: 12V DC</li>
+                        <li>Fungsi: Oksidasi kontaminan organik</li>
+                    </ul>
+                </div>
+                <div class="component-card" data-category="elektronik">
+                    <h4>📡 ESP32 Microcontroller</h4>
+                    <span class="category">Elektronik</span>
+                    <ul>
+                        <li>WiFi + Bluetooth</li>
+                        <li>Dual Core 240MHz</li>
+                        <li>Fungsi: Otak sistem IoT</li>
+                    </ul>
+                </div>
+                <div class="component-card" data-category="elektronik">
+                    <h4>🔍 Sensor pH</h4>
+                    <span class="category">Elektronik</span>
+                    <ul>
+                        <li>Range: 0-14 pH</li>
+                        <li>Akurasi: ±0.1 pH</li>
+                        <li>Fungsi: Monitoring keasaman air</li>
+                    </ul>
+                </div>
+                <div class="component-card" data-category="elektronik">
+                    <h4>💧 Sensor TDS</h4>
+                    <span class="category">Elektronik</span>
+                    <ul>
+                        <li>Range: 0-1000 ppm</li>
+                        <li>Akurasi: ±10 ppm</li>
+                        <li>Fungsi: Monitoring total dissolved solids</li>
+                    </ul>
+                </div>
+                <div class="component-card" data-category="elektronik">
+                    <h4>🌫️ Sensor Turbidity</h4>
+                    <span class="category">Elektronik</span>
+                    <ul>
+                        <li>Range: 0-4000 NTU</li>
+                        <li>Akurasi: ±5 NTU</li>
+                        <li>Fungsi: Monitoring kekeruhan air</li>
+                    </ul>
+                </div>
+                <div class="component-card" data-category="struktural">
+                    <h4>🔩 Frame Acrylic</h4>
+                    <span class="category">Struktural</span>
+                    <ul>
+                        <li>Material: Acrylic 5mm</li>
+                        <li>Dimensi: 40x30x50 cm</li>
+                        <li>Fungsi: Struktur utama prototipe</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== DASBOR IoT SECTION ========== -->
+        <section id="dasbor">
+            <h2 class="section-title">Dasbor Pemantauan IoT</h2>
+            <p class="section-desc">Data adalah inti dari sistem cerdas ini. Dasbor ini menyajikan pembacaan sensor secara <em>real-time</em>, memberikan gambaran langsung tentang kualitas air pada tahap akhir pengolahan. Pantau tren dan performa sistem dari waktu ke waktu.</p>
+            
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3>🧪 pH Air</h3>
+                    <div class="value" id="live-ph">-</div>
+                    <div class="unit">pH</div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>💎 TDS</h3>
+                    <div class="value" id="live-tds">-</div>
+                    <div class="unit">ppm</div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>🌫️ Kekeruhan</h3>
+                    <div class="value" id="live-turbidity">-</div>
+                    <div class="unit">NTU</div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>🕐 Terakhir Update</h3>
+                    <div class="value" id="live-time" style="font-size: 1.2rem;">-</div>
+                    <div class="unit">Waktu</div>
+                </div>
+            </div>
+
+            <!-- Chart Section -->
+            <div class="chart-container">
+                <h3 style="margin-bottom: 1rem; color: var(--dark);">📈 Tren Kualitas Air (24 Jam Terakhir)</h3>
+                <div class="chart-placeholder" id="chart-area">
+                    📊 Grafik akan muncul saat data terkumpul
+                </div>
+            </div>
+
+            <!-- Status Box -->
+            <div class="status-box">
+                <h3 style="color: var(--dark); margin-bottom: 1rem;">🤖 Analisis Kualitas & Prediksi</h3>
+                <p id="live-analysis-text" style="color: #7f8c8d;">Menunggu data dari server...</p>
+                <div id="live-compliance" class="status-indicator status-wait">Menunggu Koneksi</div>
+                <div style="margin-top: 1.5rem; text-align: left;">
+                    <p style="color: var(--dark); font-weight: 600;">Confidence Level:</p>
+                    <div class="confidence-bar">
+                        <div class="confidence-fill" id="confidence-fill" style="width: 0%;"></div>
+                    </div>
+                    <p style="color: #7f8c8d; font-size: 0.9rem;"><span id="live-confidence">0</span>% keyakinan prediksi</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SIMULASI AI SECTION ========== -->
+        <section id="ai">
+            <h2 class="section-title">Simulasi Prediksi AI</h2>
+            <p class="section-desc">Bagaimana jika kita bisa memprediksi hasil pengolahan? Simulator ini menggunakan logika dari model AI Random Forest untuk memprediksi apakah kualitas air akan memenuhi baku mutu berdasarkan nilai sensor. Coba ubah nilai-nilai di bawah untuk melihat prediksinya.</p>
+            
+            <div class="simulation-panel">
+                <div class="simulation-inputs">
+                    <div class="input-group">
+                        <label for="sim-ph">🧪 pH</label>
+                        <input type="number" id="sim-ph" value="7.0" step="0.1" min="0" max="14">
+                    </div>
+                    <div class="input-group">
+                        <label for="sim-tds">💎 TDS (ppm)</label>
+                        <input type="number" id="sim-tds" value="150" min="0">
+                    </div>
+                    <div class="input-group">
+                        <label for="sim-turb">🌫️ Kekeruhan (NTU)</label>
+                        <input type="number" id="sim-turb" value="5" min="0">
+                    </div>
+                </div>
+                
+                <button class="btn-simulate" onclick="runSimulation()">🚀 Jalankan Simulasi</button>
+                
+                <div class="simulation-result">
+                    <h4>Hasil Simulasi:</h4>
+                    <div id="sim-result" class="status-indicator status-wait" style="font-size: 1rem; padding: 10px 30px;">
+                        Menggunakan data Live dari sensor
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <p>&copy; 2025 Cleanova. All Rights Reserved.</p>
+        <p class="samsung">🏆 Samsung Solve For Tomorrow</p>
+        <p style="font-size: 0.8rem; margin-top: 1rem;">Teknologi Daur Ulang Limbah Cair Cerdas</p>
+    </footer>
+
+    <!-- Link ke JavaScript eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
